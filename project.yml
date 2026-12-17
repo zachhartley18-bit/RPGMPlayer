@@ -1,6 +1,10 @@
 name: RPGMPlayer
 options:
   bundleIdPrefix: com.zh
+packages:
+  ZIPFoundation:
+    url: https://github.com/weichsel/ZIPFoundation
+    from: "0.9.19"
 targets:
   RPGMPlayer:
     type: application
@@ -8,6 +12,8 @@ targets:
     deploymentTarget: "16.0"
     sources:
       - Sources
+    dependencies:
+      - package: ZIPFoundation
     info:
       path: Info.plist
       properties:
@@ -16,6 +22,7 @@ targets:
         UIFileSharingEnabled: true
         LSSupportsOpeningDocumentsInPlace: true
         UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
           - UIInterfaceOrientationLandscapeLeft
           - UIInterfaceOrientationLandscapeRight
     settings:

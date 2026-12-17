@@ -6,8 +6,8 @@
 3. Unzip it and install the IPA with TrollStore, or sign it with Feather.
 
 ## Use
-- Import: pick a game folder (the one with `index.html` or `www/`) or a `.js` add-on.
-  Unzip games in the Files app first.
+- Import menu: game zip, game folder (open it, then tap Open) or a `.js` add-on.
+- You can also paste a folder or zip into `Games` in the Files app.
 - Add-ons: toggle on before starting a game. They load after the game's own plugins,
   apply to every game, and use default parameters. `examples/FastWalk.js` is a test one.
 
